@@ -40,6 +40,9 @@ allow = [
     "Apache-2.0 WITH LLVM-exception",
     "BSD-2-Clause",
     "BSD-3-Clause",
+    # xxhash-rust <- notify 9. Permissive and OSI-approved; notify uses it to
+    # hash event batches for coalescing.
+    "BSL-1.0",
     "ISC",
     "Unicode-3.0",
     "Zlib",
