@@ -1,3 +1,25 @@
+# 0.7.1
+
+## Fixed
+
+- **Dependency advisories and yanked releases cleared.** `serde_json` 1.0.157
+  clears RUSTSEC-2026-0649, RUSTSEC-2026-0650 and RUSTSEC-2026-0659, and `url`
+  2.5.9 clears RUSTSEC-2026-0592. `serde` 1.0.230 and the transitive
+  `pin-project-lite` 0.2.19 replace releases yanked from crates.io, so
+  `cargo deny check` passes again.
+
+## Changed
+
+- Routine dependency updates: `clap` 4.6.10, `env_logger` 0.11.13, `ignore`
+  0.4.35, `jiff` 1.1.1, `notify` 9.0.0, `ratatui-image` 12.0.0, `tokio`
+  1.54.2, `toml` 1.2.3 and `zip` 9.9.0. `env_logger` no longer pulls a second
+  `jiff` (0.2.35) and its `defmt` dependency, so the tree carries one `jiff`.
+- **Image protocol detection no longer trusts terminal hints.**
+  `ratatui-image` 12 drops the `tmux` and iTerm2 environment guesses: if the
+  terminal does not answer the capability query and no font size is available,
+  previews fall back to halfblocks. Kitty gains an opt-in shared-memory
+  transfer, which rodeo does not enable.
+
 # 0.7.0
 
 ## Added
