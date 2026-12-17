@@ -49,11 +49,11 @@ syntect = { version = "5.3.0", default-features = false, features = [
     "default-syntaxes",
     "regex-fancy",
 ] }
-tar = "0.4.46"
+tar = "0.4.47"
 tempfile = "3.27.0"
 tokio = { version = "1.54.2", features = ["full"] }
 toml = "1.2.3"
-trash = "5.4.0"
+trash = "5.4.2"
 xdg = "3.0.0"
 zip = { version = "9.9.0", default-features = false, features = ["deflate"] }
 
