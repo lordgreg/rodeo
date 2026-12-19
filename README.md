@@ -1,5 +1,7 @@
 # rodeo 🤠
 
+[![Listed on Rustyard](https://rustyard.store/badge.svg)](https://rustyard.store/apps/rodeo/)
+
 Rodeo is a terminal file manager inspired by Norton and Midnight Commander,
 written in Rust. It pairs the classic dual-pane layout with Vim-style
 keybindings, a rich preview, and themes — with no runtime dependencies beyond a
