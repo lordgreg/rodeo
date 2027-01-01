@@ -25,7 +25,7 @@ image = "0.25.10"
 infer = "0.22.0"
 # Only the `std` feature: `format_date` formats a UTC timestamp and nothing
 # else, so the tzdb bundles the default features pull in are dead weight.
-jiff = { version = "1.1.1", default-features = false, features = ["std"] }
+jiff = { version = "1.2.0", default-features = false, features = ["std"] }
 libc = "0.2.192"
 log = "0.4.35"
 notify = "9.0.1"
@@ -39,7 +39,7 @@ ratatui-image = { version = "12.0.0", default-features = false, features = ["ima
 regex = "1.13.2"
 reqwest = { version = "0.13.6", features = ["blocking", "json"] }
 serde = { version = "1.0.230", features = ["derive"] }
-serde_json = "1.0.157"
+serde_json = "1.0.158"
 # Only the pieces rodeo actually uses: bundled syntax definitions loaded from
 # the binary dump, plus the fancy-regex engine (pure Rust, no onig C library).
 # Dropping yaml-load also drops yaml-rust, which is unmaintained
